@@ -27,7 +27,7 @@
 
 > **We build tools that work anywhere — software that respects your time, your data, and your money.**
 
-XANTECHS Innovation is a product studio specialising in **Flutter**, **TypeScript** and **Python**. We design and ship scalable, offline-first software that solves real-world problems — from retail POS systems with local SQLite databases to Python-driven sports automation workflows.
+XANTECHS INNOVATION is a product studio specialising in **Flutter**, **TypeScript** and **Python**. We design and ship scalable, offline-first software that solves real-world problems — from retail POS systems with local SQLite databases to Python-driven sports automation workflows.
 
 We take products from the first UI/UX wireframe to the final Google Play release. That same team and process are available for client work: Android apps, web platforms, internal tools and data products.
 
