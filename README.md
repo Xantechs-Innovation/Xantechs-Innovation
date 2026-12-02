@@ -19,7 +19,7 @@
   <img src="https://komarev.com/ghpvc/?username=Xantechs-Innovation&style=for-the-badge&color=FF0000" alt="Profile Views" />
 </div>
 
-## 🚀 About XANTECHS Innovation
+## 🚀 About XANTECHS INNOVATION
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=FF0000&center=true&vCenter=true&multiline=true&width=800&height=100&lines=A+product+studio+building+privacy-first+software.;Mobile%2C+web+and+desktop+engineering+%E2%80%94+in-house+and+for+clients." alt="Typing SVG" />
