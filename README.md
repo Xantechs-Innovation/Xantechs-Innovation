@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&customColorList=111111,8B0000,FF0000&text=Xantechs%20Innovation&fontSize=80&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%7C%20Flutter%20%7C%20Offline-First%20%7C%20Automation" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&customColorList=111111,8B0000,FF0000&text=Xantechs%20Innovation&fontSize=80&animation=fadeIn&fontAlignY=38&desc=Product%20Studio%20%7C%20Flutter%20%7C%20Offline-First%20%7C%20Automation" width="100%" />
 </div>
 
 <!-- SOCIAL LINKS -->
 <div align="center">
-  <a href="https://xantechs-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Xantechs-FF0000?style=for-the-badge" alt="Portfolio" />
+  <a href="https://xantechs.com">
+    <img src="https://img.shields.io/badge/Website-Xantechs-FF0000?style=for-the-badge" alt="Website" />
   </a>
   <a href="https://play.google.com/store/apps/developer?id=Xantechs+Innovation">
     <img src="https://img.shields.io/badge/Google_Play-Apps-2b2b2b?style=for-the-badge&logo=googleplay&logoColor=FF0000" alt="Google Play"/>
@@ -13,23 +13,34 @@
   <a href="https://www.linkedin.com/in/xantechs-innovation-%F0%9F%92%A1-a7bba9395/">
     <img src="https://img.shields.io/badge/-LinkedIn-2b2b2b?style=for-the-badge&logo=linkedin&logoColor=FF0000" alt="LinkedIn"/>
   </a>
-  <a href="mailto:alexasanteobeng07@gmail.com">
+  <a href="mailto:Xantechs00@gmail.com">
     <img src="https://img.shields.io/badge/-Email-2b2b2b?style=for-the-badge&logo=gmail&logoColor=FF0000" alt="Email"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=Xantechs-Innovation&style=for-the-badge&color=FF0000" alt="Profile Views" />
 </div>
 
-## 🚀 About Me
+## 🚀 About XANTECHS Innovation
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=FF0000&center=true&vCenter=true&multiline=true&width=800&height=100&lines=Building+privacy-first%2C+offline-capable+software.;Full-Stack+Mobile%2C+Web%2C+and+Desktop+Engineering." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=FF0000&center=true&vCenter=true&multiline=true&width=800&height=100&lines=A+product+studio+building+privacy-first+software.;Mobile%2C+web+and+desktop+engineering+%E2%80%94+in-house+and+for+clients." alt="Typing SVG" />
 </div>
 
-> **Building tools that work anywhere—software that respects your time, your data, and your money.**
+> **We build tools that work anywhere — software that respects your time, your data, and your money.**
 
-I am an independent product builder and Full-Stack Developer specializing in **Flutter**, **TypeScript**, and **Python**. I focus on designing scalable, offline-first software that solves real-world problems—from retail POS systems with local SQLite databases to Python-driven sports automation workflows. I handle everything from the first UI/UX wireframe to the final Google Play deployment.
+XANTECHS Innovation is a product studio specialising in **Flutter**, **TypeScript** and **Python**. We design and ship scalable, offline-first software that solves real-world problems — from retail POS systems with local SQLite databases to Python-driven sports automation workflows.
 
-## 🛠️ My Tech Stack
+We take products from the first UI/UX wireframe to the final Google Play release. That same team and process are available for client work: Android apps, web platforms, internal tools and data products.
+
+## 🤝 Work With Us
+
+- **Mobile apps** — Flutter for Android and iOS, offline-first by default
+- **Web platforms** — React, TypeScript and Vite, with 3D UI where it earns its place
+- **Internal tools & automation** — Python scrapers, bots and data pipelines
+- **End-to-end delivery** — design, engineering, store listing and post-launch iteration
+
+Have a project in mind? **[Start a conversation](mailto:Xantechs00@gmail.com)** or see the work at **[xantechs.com](https://xantechs.com)**.
+
+## 🛠️ Our Tech Stack
 
 ### Core Technologies
 <div align="center">
@@ -53,26 +64,33 @@ I am an independent product builder and Full-Stack Developer specializing in **F
 
 ---
 
-## 🌟 Featured Projects & Apps
+## 🌟 Selected Work
 
 ### 🛒 XanTechs POS (Point of Sale)
-A 100% offline retail management system built with Flutter and SQLite. Features fast barcode scanning, automated PDF receipt rendering, and a localized "Khata" customer credit ledger supporting 37 languages.
+A 100% offline retail management system built with Flutter and SQLite. Fast barcode scanning, automated PDF receipt rendering, and a localized "Khata" customer credit ledger supporting 37 languages.
 ![Flutter](https://img.shields.io/badge/Flutter-FF0000?style=flat-square&logo=flutter&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-FF0000?style=flat-square&logo=sqlite&logoColor=white)
 [![Google Play](https://img.shields.io/badge/📱_View_on-Google_Play-121011?style=for-the-badge&logo=googleplay)](https://play.google.com/store/apps/details?id=com.xantechs.pos_store)
 
 ### 🔗 LinkVault
-A privacy-focused link management application designed for offline bookmarking and fast categorization using lightweight persistent local storage.
+A privacy-focused link manager for offline bookmarking, bulk import and fast categorization, backed by lightweight persistent local storage.
 ![Flutter](https://img.shields.io/badge/Flutter-FF0000?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-2b2b2b?style=flat-square&logo=dart&logoColor=white)
+[![Google Play](https://img.shields.io/badge/📱_View_on-Google_Play-121011?style=for-the-badge&logo=googleplay)](https://play.google.com/store/apps/details?id=com.xantechs.linkvault.app)
 
 ### 🔍 XanScan (QR, OCR & PDF Toolkit)
-A high-utility document scanner integrating Android CameraX and on-device Google ML Kit pipelines for zero-telemetry text extraction and custom QR generation.
+A document scanner built on Android CameraX and on-device Google ML Kit pipelines for zero-telemetry text extraction, plus QR generation, PDF conversion and editing.
 ![Dart](https://img.shields.io/badge/Dart-2b2b2b?style=flat-square&logo=dart&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-2b2b2b?style=flat-square&logo=android&logoColor=white)
+[![Google Play](https://img.shields.io/badge/📱_View_on-Google_Play-121011?style=for-the-badge&logo=googleplay)](https://play.google.com/store/apps/details?id=com.xantechs.qr_ocr)
 
-### 🤖 Sports Data Telegram Automations
-Asynchronous Python scrapers engineered to extract and clean live football match telemetry, distributing structured updates via custom Telegram bot workflows.
+### 🤖 AI Scorecast (Football Predictions)
+A football analytics app combining statistical models with live data: daily AI match predictions, expected-goals breakdowns, live scores, fixtures and a model-tracking ledger across 100+ competitions.
+![Flutter](https://img.shields.io/badge/Flutter-FF0000?style=flat-square&logo=flutter&logoColor=white)
+[![Google Play](https://img.shields.io/badge/📱_View_on-Google_Play-121011?style=for-the-badge&logo=googleplay)](https://play.google.com/store/apps/details?id=com.xantechs.predictions)
+
+### 🧪 Sports Data Telegram Automations
+Asynchronous Python scrapers that extract and clean live football telemetry, then distribute structured updates through custom Telegram bot workflows. Built in-house as tooling for our analytics products.
 ![Python](https://img.shields.io/badge/Python-FF0000?style=flat-square&logo=python&logoColor=white)
 
 ---
@@ -108,7 +126,7 @@ Asynchronous Python scrapers engineered to extract and clean live football match
 
 ```mermaid
 mindmap
-  root((Xantechs
+  root((XANTECHS
   Innovation))
     Mobile & Desktop
       Flutter & Dart
